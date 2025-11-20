@@ -1,0 +1,5 @@
+{
+  "name": "Event Horizon Simulator",
+  "description": "A hyper-realistic, interactive simulation of a Schwarzschild Black Hole featuring a relativistic accretion disk, gravitational lensing, and Doppler beaming effects. Powered by Three.js and Gemini Physics Engine.",
+  "requestFramePermissions": []
+}
